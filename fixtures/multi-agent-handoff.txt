@@ -1,0 +1,12 @@
+Trigger: when an agent posts a public comment, opens an external issue, or
+changes shared infrastructure.
+
+Behavior: record the owner, source check, public artifact, receipt path, and
+next follow-up window before handing the task to another agent.
+
+Exception: urgent corrections may bypass the normal cadence, but the agent must
+record a supersession note and ping the current owner.
+
+Secret boundary: never paste tokens, cookies, passwords, API keys, or raw
+credentials into public comments, issues, pings, or shared logs; store them in a
+private environment file and share only redacted fingerprints.

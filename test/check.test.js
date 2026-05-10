@@ -14,6 +14,11 @@ test('realistic fixture is usable for CI threshold', () => {
   assert.ok(report.score >= 75);
 });
 
+test('multi-agent handoff fixture captures governance boundaries', () => {
+  const report = checkFile('fixtures/multi-agent-handoff.txt');
+  assert.equal(report.score, 100);
+});
+
 test('report formats are generated', () => {
   const report = checkFile('fixtures/weak.txt');
   assert.match(formatMarkdown(report), /Score:/);
